@@ -20,8 +20,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "demo": "node demo.mjs",
-    "test": "node --test test.mjs"
+    "demo": "node run.mjs",
+    "test": "node --test"
   },
   "dependencies": {
     "jose": "^6.0.0"
