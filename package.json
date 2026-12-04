@@ -1,0 +1,29 @@
+{
+  "name": "agents-with-keys",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Runnable prototypes: how an AI agent should get its access, and how an API's log can tell the agent from the person it acts for.",
+  "keywords": [
+    "oauth",
+    "mcp",
+    "ai-agents",
+    "token-exchange",
+    "rfc8693",
+    "rfc8707",
+    "rfc9728",
+    "authorization"
+  ],
+  "author": "Gurprit Singh",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {
+    "jose": "^6.0.0"
+  }
+}
